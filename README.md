@@ -20,7 +20,9 @@ A calmer workspace for project work. TaskFlow combines a focused task board with
 
 ## Screenshots
 
-Screenshots of the running app will be added after the first hosted deployment. The sample tasks shown in the app are illustrative and are not usage statistics.
+![TaskFlow workspace showing the sample task board and project summary.](docs/screenshots/taskflow-workspace.jpg)
+
+Captured locally in the sample workspace. The tasks and summary values are illustrative and are not usage statistics.
 
 ## Technology
 
@@ -103,4 +105,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please include a focused description and
 - Add role management and project ownership transfer
 - Add database-backed activity, comments, and audit history
 - Add database integration and browser accessibility tests
-- Add real deployment screenshots and a release workflow
+- Add a hosted deployment preview and release workflow
+
